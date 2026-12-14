@@ -1,4 +1,4 @@
-# 🌍 SafeSphere — AI-Powered Air Quality Monitoring System
+# 🌍  SafeSphere — AI-Powered Air Quality Monitoring System
 
 SafeSphere is a full-stack intelligent system that analyzes air quality using a hybrid AI approach combining Machine Learning, rule-based logic, and LLM-generated insights.
 
