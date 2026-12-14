@@ -349,6 +349,6 @@ to deliver reliable and intelligent air quality monitoring.
 
 ## 👩‍💻 Author
 
-Neha Reddy
+Sandeep Reddy
 
 ---
